@@ -1,6 +1,6 @@
 cask "minitune" do
-  version "1.0.44,20261126-215853"
-  sha256 "7ca2185ed4a8a1efaf0f2601c3eddc2e6aaebba4160ccf794c030d4648d908a4"
+  version "1.0.45,20261128-082942"
+  sha256 "15cf8f11eda016c9f30dd8f78e4546a9df2223ee22ef00c48c1f442cf8ff81d1"
 
   url "https://downloads.minitune.app/releases/MiniTune-#{version.csv.second}.dmg"
   name "MiniTune"
